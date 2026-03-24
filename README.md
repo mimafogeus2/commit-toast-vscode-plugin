@@ -1,6 +1,6 @@
 # Commit Toast
 
-A VS Code extension that displays toast notifications from commit messages.
+A VS Code extension that displays toast notifications from commit messages. Based on the [commit-toast](https://www.npmjs.com/package/commit-toast) convention.
 
 When commits are introduced via **merge**, **rebase**, **checkout**, or **pull**, any commit message containing `<commit-toast>` tags will trigger a VS Code notification with the tag's content.
 

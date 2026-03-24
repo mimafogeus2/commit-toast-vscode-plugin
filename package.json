@@ -7,6 +7,11 @@
   "engines": {
     "vscode": "^1.95.0"
   },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mimafogeus2/commit-toast-vscode-plugin"
+  },
   "categories": ["Other"],
   "activationEvents": ["workspaceContains:.git"],
   "main": "./out/extension.js",

@@ -1,0 +1,43 @@
+{
+  "name": "commit-toast",
+  "displayName": "Commit Toast",
+  "description": "Show toast notifications from commit messages containing <commit-toast> tags",
+  "version": "0.1.0",
+  "publisher": "commit-toast",
+  "engines": {
+    "vscode": "^1.95.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": ["workspaceContains:.git"],
+  "main": "./out/extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "Commit Toast",
+      "properties": {
+        "commitToast.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable or disable commit toast notifications"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^22.0.0",
+    "@types/vscode": "^1.95.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "@vscode/test-cli": "^0.0.10",
+    "@vscode/test-electron": "^2.4.1",
+    "eslint": "^9.0.0",
+    "typescript": "^5.7.0"
+  }
+}
